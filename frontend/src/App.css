@@ -1,0 +1,44 @@
+.ptz-slider {
+  appearance: none;
+  height: 0.55rem;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.82), rgba(115, 115, 115, 0.65));
+  outline: none;
+}
+
+.ptz-slider::-webkit-slider-runnable-track {
+  height: 0.55rem;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.28), rgba(115, 115, 115, 0.22));
+}
+
+.ptz-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 1rem;
+  height: 1rem;
+  margin-top: -0.22rem;
+  border-radius: 9999px;
+  border: 2px solid rgba(255, 255, 255, 0.88);
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.08);
+}
+
+.ptz-slider::-moz-range-track {
+  height: 0.55rem;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.28), rgba(115, 115, 115, 0.22));
+}
+
+.ptz-slider::-moz-range-thumb {
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.88);
+  border-radius: 9999px;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.08);
+}
+
+.ptz-slider:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.88);
+  outline-offset: 4px;
+}
